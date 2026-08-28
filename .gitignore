@@ -1,0 +1,27 @@
+# Test decks (private) and tool output
+deck.pdf
+deck_fixed.pdf
+*_fixed.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# uv / virtual environments
+.venv/
+venv/
+.python-version
+
+# Tooling caches
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
